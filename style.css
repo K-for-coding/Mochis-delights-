@@ -1,0 +1,281 @@
+@import url('https://fonts.googleapis.com/css2?family=Itim&display=swap');
+
+body {
+font-family: "Itim";
+font-weight: 400;
+margin-top: 20px;
+}
+
+h1 {
+color: white;
+height: 60px;
+align-content: center ;
+background-color:#EDD1D1;
+position: fixed;
+top: -22px;
+width: 100%;
+max-width: 100%;
+text-indent: 20px;
+z-index: 11;
+}
+
+ul {
+display: flex;
+margin-left: 970px;
+list-style: none;
+position: fixed;
+top: 3px;
+z-index: 111;
+}
+
+li {
+margin-left: 20px;
+color:white;
+text-decoration: underline;
+transition: 0.5s;
+}
+
+.a {
+background-image: url(https://tse4.mm.bing.net/th/id/OIP.uieknyA-q0k_IUgw5pSThAAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3);
+width: 400px;
+height: 266px;
+border-radius: 10px;
+justify-self: end;
+margin: 10px;
+margin-top: 100px;
+margin-right: 0px;
+display: flex;
+}
+
+.b, .c, button {
+position: relative;
+bottom: 250px;
+left: 30px;
+color: #d2a9a9;
+font-size: 40px;
+width: 500px;
+}
+
+.c {
+font-size: 20px;
+}
+
+.d {
+position: relative;
+bottom: 90px;
+text-align: center;
+background-color: #d2a9a9;
+padding: 10px;
+color: white;
+}
+
+button{
+border: none;
+background-color: #d2a9a9;
+color: white;
+font-family: "Itim";
+font-weight: 400;
+font-size: 16px;
+width: 100px;
+padding: 10px;
+border-radius: 10px;
+transition: 1s;
+}
+
+li:hover{
+color: #d2a9a9;
+font-size: 18px;
+}
+
+button:hover{
+padding: 13px 13px;
+cursor: pointer;
+font-size: 16.5px;
+}
+
+.e, .f {
+text-align: center;
+position: relative;
+bottom: 120px;
+font-size: 25px;
+color: #d2a9a9;
+}
+
+.f {
+font-size: 16px;
+}
+
+.flex {
+display: flex;
+justify-content: space-around;
+margin-top: -100px;
+}
+
+.g {
+box-shadow: 3px 3px 5px 5px #d2a9a9;
+width: 200px;
+height: 250px;
+border-radius: 10px;
+transition: 1.5s;
+margin: 50px;
+}
+
+.h {
+margin: 60px;
+margin-top: 30px;
+margin-left: 45px;
+border-radius: 5px;
+}
+
+.name {
+text-align: center;
+color: #a78282;
+margin-top: -50px;
+}
+
+.price{
+text-align: center;
+color: #e2b2b2;
+font-weight: bold;
+text-decoration: underline #e2b2b2;
+}
+
+.g:hover{
+margin-top: -5px;
+}
+
+.flexx {
+display: flex;
+justify-content: space-around;
+margin-top: 50px;
+}
+
+h2, .oh {
+color: white;
+margin-top: -5px;
+}
+
+.ok{
+width: 500px;
+padding: 5px;
+padding-top: 7px;
+background-color: #d2a9a9;
+height: 60px;
+border-radius: 5px;
+margin: 20px;
+}
+
+.serv {
+background-color: #EDD1D1;
+padding: 10px;
+width: 400px;
+color: #a78282;
+text-align: center;
+}
+
+.flexxx{
+display: flex;
+justify-content: space-around;
+margin-top: 0px;
+flex-wrap: wrap;
+}
+
+h5 {
+color: #a78282;
+font-size: 30px;
+margin-top: 100px;
+text-align: center;
+}
+
+.contact {
+color: #a78282;
+text-align: center;
+font-size: 30px;
+margin-top: 80px;
+}
+
+form {
+background-color: #edd1d1cc;
+width: 500px;
+padding: 10px;
+height: 350px;
+display: flexbox;
+justify-self: center;
+border-radius: 5px;
+}
+
+input {
+width: 450px;
+margin-left: 20px;
+margin-top: 15px;
+height: 40px;
+border: solid 2px #d2a9a9ab;
+border-radius: 5px;
+font-family: "Itim";
+font-weight: 400;
+text-indent: 20px;
+}
+
+.submit {
+width: 150px;
+margin-top: 10px;
+background-color: #d2a9a9;
+color: white;
+font-family: "Itim";
+font-weight: 400;
+text-indent: 0px;
+font-size: 20px;
+transition: 1s;
+}
+
+.stuff {
+margin-top: 80px;
+display: flex;
+color: #b78989;
+margin-left: 360px;
+}
+
+.big {
+height: 90px;
+}
+
+.submit:hover {
+margin-top: 0px;
+}
+
+/* ----------------------------------------------------------------------------------------------- */
+
+@media (max-width: 950px) {
+.flex, .flexx {
+flex-wrap: wrap;
+}
+
+.b, .c {
+left: 10px;
+color: #d2a9a9;
+font-size: 30px;
+width: 300px;
+margin-top: 100px;
+}
+
+.c {
+font-size: 15px;
+}
+
+.a {
+width: 300px;
+height: 166px;
+}
+
+button {
+margin-top: 0px;
+left: 10px;
+bottom: 370px;
+}
+
+.d {
+position: relative;
+bottom: 190px;
+}
+}
+
